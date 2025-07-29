@@ -55,7 +55,7 @@ This blog raises the following questions:
 
 The 2025 PLF and PLFSS resemble **a carefully staged performance**, buying time rather than offering credible reform. The machinery is working, but **without direction, oversight, or visible structural impact**.
 
-> _“When the law becomes a show, the citizen looks away.”_ — **ARGENTPUBLIC.FR**
+> _“When the law becomes a show, the citizen looks away.”_ — **#CaféBudget #ArgentPublic @CafeBudget_FR**
 
 ---
 
